@@ -13,7 +13,7 @@ export default function HomePage() {
     <div className={styles.pageWrapper}>
       <header className={styles.header}>
         <div>
-          <h1>Bem-vinda de volta, Ana! 👋</h1>
+          <h1>Bem-vindo de volta, João! 👋</h1>
           <p>Aqui está o resumo do seu mês.</p>
         </div>
       </header>

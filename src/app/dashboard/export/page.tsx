@@ -40,7 +40,7 @@ export default function ExportPage() {
           {/* Preview da HQ */}
           <div className="relative w-full aspect-[4/3] bg-white rounded-xl shadow-lg border border-gray-200 mb-6 overflow-hidden p-2 group cursor-zoom-in">
              <Image 
-                src="/cards/image.png" 
+                src="/cards/image-dentista-narrativa.jpeg" 
                 alt="Preview da HQ" 
                 fill 
                 className="object-contain p-2 group-hover:scale-105 transition-transform"
