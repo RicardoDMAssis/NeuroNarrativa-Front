@@ -1,0 +1,12 @@
+.container {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.content {
+  flex: 1;
+  margin-left: 80px; /* Largura da Sidebar */
+  padding: 40px;
+  max-width: 1200px;
+}
