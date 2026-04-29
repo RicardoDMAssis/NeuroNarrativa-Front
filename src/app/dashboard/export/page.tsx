@@ -51,7 +51,7 @@ export default function ExportPage() {
              </div>
           </div>
 
-          <button className="w-full bg-blue-600 hover:bg-blue-700 text-white py-4 rounded-2xl font-bold transition-all shadow-lg shadow-blue-100 mt-auto">
+          <button className="w-full bg-blue-600 hover:bg-blue-700 hover:cursor-pointer text-white py-4 rounded-2xl font-bold transition-all shadow-lg shadow-blue-100 mt-auto">
             Gerar PDF (A4)
           </button>
         </div>
@@ -89,12 +89,12 @@ export default function ExportPage() {
 
             <button 
               onClick={copyToClipboard}
-              className="w-full border-2 border-blue-100 text-blue-700 py-3 rounded-2xl font-bold hover:bg-blue-50 transition"
+              className="w-full border-2 border-blue-100 text-blue-700 hover:cursor-pointer py-3 rounded-2xl font-bold hover:bg-blue-50 transition"
             >
               Copiar link
             </button>
 
-            <button className="w-full bg-green-50 text-green-700 py-4 rounded-2xl font-bold flex items-center justify-center gap-2 border border-green-100 hover:bg-green-100 transition shadow-sm">
+            <button className="w-full bg-green-50 text-green-700 py-4 hover:cursor-pointer rounded-2xl font-bold flex items-center justify-center gap-2 border border-green-100 hover:bg-green-100 transition shadow-sm">
               <MessageCircle className="fill-green-700 text-green-50 text-xs" /> Compartilhar via WhatsApp
             </button>
           </div>
